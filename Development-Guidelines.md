@@ -1,3 +1,13 @@
+# Instructions
+
+Every instruction should contain a general description of the function and parameters if needed.
+```
+//General description
+if()
+{
+   ...
+}
+
 ```
 
 # Line Length
