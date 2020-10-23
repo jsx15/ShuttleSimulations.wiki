@@ -1,6 +1,6 @@
 # Controlling structures
 
-Every controlling structure should have the folowing form
+Every controlling structure should have the following form
 ```
 structure()
 {
